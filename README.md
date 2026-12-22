@@ -1,7 +1,7 @@
 # 📚 تکنو درس | Techno Dars
 
 <p align="center">
-  <img src="assets/technodars-logo.webp" alt="لوگوی تکنو درس" width="220"/>
+  <img src="technodars-logo-transparent.webp" alt="لوگوی تکنو درس" width="220"/>
 </p>
 
 <h3 align="center">
