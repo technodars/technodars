@@ -1,12 +1,10 @@
 # 📚 تکنو درس | Techno Dars
 
-<p align="center">
-  <img src="technodars-logo-transparent.webp" alt="لوگوی تکنو درس" width="220"/>
-</p>
+<p align="right">   \<a href="README_EN.md">🇬🇧 English Version\</a> \</p>
 
-<h3 align="center">
-  تلفیقی از آموزش، خلاقیت و فناوری
-</h3>
+<p align="center"><img src="technodars-logo-transparent.webp" alt="لوگوی تکنو درس" width="220"/></p>
+
+<h3 align="center">   تلفیقی از آموزش، خلاقیت و فناوری </h3>
 
 ---
 
@@ -36,7 +34,7 @@
 ---
 
 <p align="center">
-  <strong>تکنو درس | Techno Dars</strong>
-  <br/>
-  <sub>آموزش • فناوری • نوآوری</sub>
+&#x20; <strong>تکنو درس | Techno Dars</strong>
+&#x20; <br/>
+&#x20; <sub>آموزش • فناوری • نوآوری</sub>
 </p>
