@@ -1,6 +1,6 @@
 # 📚 تکنو درس | Techno Dars
 
-<p align="right">   \<a href="README_EN.md">🇬🇧 English Version\</a> \</p>
+<p align="right">   <a href="README_EN.md">🇬🇧 English Version</a> </p>
 
 <p align="center"><img src="technodars-logo-transparent.webp" alt="لوگوی تکنو درس" width="220"/></p>
 
