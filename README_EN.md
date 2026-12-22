@@ -1,8 +1,12 @@
 # 📚 Techno Dars
 
-<p align="center"> <img src="technodars-logo-transparent.webp" alt="Techno Dars Logo" width="220"/> </p>
+<p align="left">   <a href="README.md">🇮🇷 نسخه فارسی</a> </p>
 
-<h3 align="center"> Where Education Meets Technology </h3>
+<p align="center">   <img src="technodars-logo-transparent.webp" alt="Techno Dars Logo" width="220"/> </p>
+
+<h3 align="center">
+&#x20; Where Education Meets Technology
+</h3>
 
 ---
 
@@ -31,4 +35,8 @@ Techno Dars is currently inactive. No active projects, product development, or o
 
 ---
 
-<p align="center"> <strong>Techno Dars</strong> <br/> <sub>Education • Technology • Innovation</sub> </p>
+<p align="center">
+&#x20; <strong>Techno Dars</strong>
+&#x20; <br/>
+&#x20; <sub>Education • Technology • Innovation</sub>
+</p>
